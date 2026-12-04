@@ -21,6 +21,39 @@ A project focused on detecting musical notes and chords played on an electric gu
 
 [Guitar Key Detection System (Officially Working)](https://drive.google.com/file/d/1wev5ISjBDpGWXXvGDHWWp2vrMQXHoieD/view?usp=sharing)
 
+### Website-Based Guitar Key Detection Demo
+
+The initial working implementation successfully resolved the issues encountered during development and connected the guitar key detection software to a website interface.
+
+The website provided a visual way to interact with the system and observe the detected musical information. This demonstrated how the signal-processing software could be integrated with a graphical interface rather than operating exclusively through the terminal.
+
+### Guitar-Controlled Gaming
+
+The final implementation expanded on the website-based functionality by introducing keyboard emulation through guitar chord detection.
+
+Instead of simply identifying chords, the system maps detected guitar chords to keyboard inputs. This allows the guitar to act as an alternative input device for playing video games and interacting with other applications.
+
+For the demonstration, six open guitar strings were used to establish the chord mappings. This was intentional, as the professor playing the demonstration did not have prior guitar experience. Using open strings made the system easier to learn and demonstrate.
+
+The implemented keyboard mappings were:
+
+| Guitar Chord | Keyboard Input |
+|---|---|
+| Chord 1 | W |
+| Chord 2 | A |
+| Chord 3 | S |
+| Chord 4 | D |
+| Chord 5 | Space |
+| Chord 6 | F |
+
+The system was demonstrated using **Super Mario**, with the professor controlling the game by playing the corresponding guitar chords.
+
+An important feature of this implementation is that the chord-to-keyboard mappings can be customized. Different chords can be assigned to different keyboard inputs depending on the application or the user's learning objectives.
+
+This also introduces a potential educational application: users could practise specific guitar chords by assigning them to controls in a video game. Rather than following a fixed set of chords, the mappings could be adjusted to target whichever chords a player wants to improve.
+
+The goal is to combine guitar practice with interactive gameplay, making the learning process more engaging while demonstrating how audio processing can be used as an alternative human-computer interface.
+
 ## External Libraries
 
 ### KissFFT
