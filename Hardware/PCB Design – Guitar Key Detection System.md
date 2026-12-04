@@ -118,33 +118,23 @@ The following images will document the PCB design and its development in Altium 
 
 ### 2D PCB Layout
 
-![2D PCB Layout](Images/pcb_layout.png)
+<img width="847" height="343" alt="image" src="https://github.com/user-attachments/assets/5d6282de-808e-41b8-b37f-cdd78a921096" />
+
 
 *Figure 1. Two-dimensional PCB layout showing component placement and copper routing.*
 
 ### 3D PCB View
 
-![3D PCB View](Images/pcb_3d_view.png)
+<img width="846" height="356" alt="image" src="https://github.com/user-attachments/assets/c0234c3c-5074-4870-9b08-5a8dbcb08efa" />
 
 *Figure 2. Three-dimensional representation of the PCB in Altium Designer.*
 
-### Component Placement
+### Schematic
+<img width="550" height="370" alt="image" src="https://github.com/user-attachments/assets/4712c3a7-3bd7-4490-b505-cf2d98d4e8ba" />
 
-![Component Placement](Images/pcb_component_placement.png)
+<img width="660" height="330" alt="image" src="https://github.com/user-attachments/assets/0d29c1ef-30cf-4477-96dc-235b5d3185aa" />
 
-*Figure 3. Component placement and organization on the PCB.*
-
-## Project Files
-
-The Altium project files are organized to allow the design to be opened, inspected, and modified.
-
-| File | Description |
-|---|---|
-| `.PrjPcb` | Main Altium PCB project file |
-| `.SchDoc` | Circuit schematic document |
-| `.PcbDoc` | PCB layout document |
-
-Additional manufacturing files, such as Gerber files and NC drill files, can be included once the board is prepared for fabrication.
+*Figure 3 & 4. While in a rush to make the PCB, the schematic and design definitely need work, but using KiCad I made another schematic that essentially sums up all the work 
 
 ## Future Development
 
@@ -156,6 +146,8 @@ The next stages of PCB development include:
 - Generating manufacturing outputs.
 - Fabricating and assembling the PCB.
 - Testing the assembled board and verifying its operation with the analog input circuit and embedded system.
+
+# Currently made the Gerber file and sent it to JLCPCB
 
 ## Conclusion
 
