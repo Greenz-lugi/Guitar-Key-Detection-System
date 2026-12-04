@@ -1,4 +1,4 @@
-PCB Design – Guitar Key Detection System
+# PCB Design – Guitar Key Detection System
 
 ## Overview
 
@@ -94,19 +94,19 @@ The analog input design includes an RC low-pass filter consisting of a 220 Ω re
 
 The cutoff frequency of this filter is determined by:
 
-$$
+\[
 f_c = \frac{1}{2\pi RC}
-$$
+\]
 
 Using the selected component values:
 
-$$
+\[
 f_c = \frac{1}{2\pi(220)(100\times10^{-9})}
-$$
+\]
 
-$$
+\[
 f_c \approx 7.23\text{ kHz}
-$$
+\]
 
 An optional potentiometer connection is being considered in parallel with the 220 Ω resistor path to allow experimentation with the filter resistance and cutoff frequency.
 
