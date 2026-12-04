@@ -37,9 +37,13 @@ The project is divided into three main stages:
 - Analysis of sampled guitar signals.
 - Identification of musical notes and chords.
 
-## Current Progress
+## Project Development & Demonstrations
 
-The current prototype successfully captures guitar input and identifies several chords, including:
+The project has evolved from an initial guitar audio-processing prototype into a working system that combines real-time musical input detection, a website interface, and guitar-controlled gaming.
+
+### Real-Time Guitar Key Detection
+
+The initial software implementation successfully captured guitar audio and identified several musical chords, including:
 
 - A minor (Am)
 - B minor (Bm)
@@ -48,27 +52,64 @@ The current prototype successfully captures guitar input and identifies several 
 - D major (D)
 - E major (E)
 
-Further development will focus on improving chord recognition, refining signal processing, and expanding the range of detectable chords. Mainly on the software end, having it not lag or be as sensitive to certain signals, where, in some cases, it starts repeating previous chords or becomes sensitive to the signals that came in rather than what is coming in. 
+This established the foundation for the project, demonstrating that guitar audio could be processed and analyzed to recognize musical information in real time.
 
-Aside from the software end, we currently have two designs for the hardware, one developed by Jamal and another by Dhared. The more advanced one is coming along as a mix between the two designs to ultimately have the analog aspect of the system be complete. 
+### Website Integration
 
-Our objective is to make this something professional, manufacturable, and scalable, since in a professional working environment that is the goal of a company. 
+The next stage connected the guitar detection software to a website interface.
 
-So we're planning on potentially looking into PCB design, a 3D model to encase the electronics, and having some Javascript/HTML/CSS into the mix to make this into a website. Goals for us to strive for and implement within our design. 
+This provided a visual way to interact with the system and observe its output, moving beyond terminal-based operation. The software and website were successfully demonstrated together, establishing a working connection between the audio-processing system and a graphical user interface.
 
-What to do with the knowledge of the keys played depends on the user; we were thinking an application we can first try and implement is having them act as key binds in video games. Stuff like A minor (Am) being jump, G major (G) being shoot a fireball, and C major (C) being whatever the user would like.
+### Guitar-Controlled Gaming
 
-## A Glimpse at Current Development:
+The latest software implementation expanded on the website functionality by introducing keyboard emulation through guitar inputs.
 
-<img width="511" height="365" alt="image" src="https://github.com/user-attachments/assets/d5b3f32a-befe-4d6e-bc5b-2f0eec3e6176" />
+Detected guitar inputs were assigned to keyboard controls, allowing the guitar to function as an alternative input device for video games.
 
-<img width="550" height="372" alt="image" src="https://github.com/user-attachments/assets/2a605aa8-99ce-466d-a485-0e2fb0ae4ad0" />
+For the demonstration, six open guitar strings were used as inputs. This was intentional, as the professor participating in the demonstration did not have prior guitar experience. Using open strings made the system easier to learn and demonstrate.
 
+The six inputs were mapped to the following keyboard controls:
 
-The link below is a video of the system working alongside the code for the first time:
+| Guitar Input | Keyboard Control |
+|---|---|
+| Input 1 | W |
+| Input 2 | A |
+| Input 3 | S |
+| Input 4 | D |
+| Input 5 | Space |
+| Input 6 | F |
 
-[Guitar Key Detection System (Officially Working)](https://drive.google.com/file/d/1wev5ISjBDpGWXXvGDHWWp2vrMQXHoieD/view?usp=sharing)
+The system was demonstrated using **Super Mario**, with the professor controlling the game through the guitar.
 
+An important feature of this implementation is that the input-to-keyboard mappings are customizable. Users can assign different guitar inputs to whichever keyboard controls they want, depending on the application or their learning objectives.
+
+This introduces a potential educational application for the project: learning guitar through video games. Instead of practising chords in isolation, users could assign specific chords to game controls and practise the ones they want to improve while playing.
+
+The website functionality is also retained, allowing the system to provide a visual interface alongside its gaming capabilities.
+
+### Hardware Development
+
+Alongside the software, the project has explored multiple analog front-end designs for conditioning the guitar signal before it reaches the ADC.
+
+The current direction is to combine the strongest aspects of the hardware designs developed by Jamal and Dhared into a more complete and refined implementation.
+
+Further hardware development includes PCB design, with the longer-term goal of producing a compact and reliable circuit suitable for integration into a physical enclosure.
+
+### Future Improvements
+
+Although the main functionality has been demonstrated, there are still areas that could be improved.
+
+On the software side, further work could focus on reducing latency, improving chord recognition stability, and preventing previously detected inputs from being repeated when a new signal is being played.
+
+On the hardware side, future work could include PCB fabrication, a 3D-printed enclosure for the electronics, and further refinement of the analog signal-conditioning circuitry.
+
+Ultimately, the goal is to develop a reliable and scalable system while exploring applications that combine embedded systems, music, and human-computer interaction.
+
+## Development Demonstrations
+
+The following video documents the initial working implementation of the guitar key detection system:
+
+[Guitar Key Detection System – Initial Working Demonstration](https://drive.google.com/file/d/1wev5ISjBDpGWXXvGDHWWp2vrMQXHoieD/view?usp=sharing)
 
 
 
