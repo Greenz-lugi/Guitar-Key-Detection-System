@@ -134,7 +134,7 @@ The following images will document the PCB design and its development in Altium 
 
 <img width="660" height="330" alt="image" src="https://github.com/user-attachments/assets/0d29c1ef-30cf-4477-96dc-235b5d3185aa" />
 
-*Figure 3 & 4. While I was rushing to make the PCB, the schematic and design definitely need work, but I used KiCad to create another schematic that summarizes the work. *
+*Figure 3 & 4. While I was rushing to make the PCB, the schematic and design definitely need work, but I used KiCad to create another schematic that summarizes the work.*
 
 ## Future Development
 
